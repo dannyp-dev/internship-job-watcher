@@ -11,9 +11,9 @@
     }
   },
   "critical_source_failure_streaks": {
-    "Workday: NVIDIA": 136,
-    "Workday: Snap": 18,
-    "Workday: Zillow": 42
+    "Workday: NVIDIA": 137,
+    "Workday: Snap": 19,
+    "Workday: Zillow": 43
   },
   "critical_source_failures": [
     "Ashby: Cursor",
@@ -25,21 +25,22 @@
   ],
   "initialized_at": "2026-09-10T20:01:13+00:00",
   "last_check_status": "degraded",
-  "last_checked_at": "2026-12-17T19:31:01+00:00",
-  "last_fetched_job_count": 29300,
-  "last_matched_job_count": 335,
+  "last_checked_at": "2026-12-17T19:46:10+00:00",
+  "last_fetched_job_count": 29297,
+  "last_matched_job_count": 336,
   "last_notification_errors": [],
   "last_pending_notification_count": 0,
   "last_source_failures": [
     "Workday: NVIDIA: Could not fetch https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs: HTTP Error 429: Too Many Requests",
-    "Workday: Autodesk: Could not fetch https://autodesk.wd1.myworkdayjobs.com/wday/cxs/autodesk/uni/jobs: HTTP Error 429: Too Many Requests",
-    "Workday: Adobe: Could not fetch https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs: HTTP Error 429: Too Many Requests",
-    "Ashby: Cursor: Could not fetch https://api.ashbyhq.com/posting-api/job-board/cursor: HTTP Error 404: Not Found",
     "Workday: Snap: Could not fetch https://snapchat.wd1.myworkdayjobs.com/wday/cxs/snapchat/snap/jobs: HTTP Error 429: Too Many Requests",
+    "Workday: Adobe: Could not fetch https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs: HTTP Error 429: Too Many Requests",
+    "Workday: Autodesk: Could not fetch https://autodesk.wd1.myworkdayjobs.com/wday/cxs/autodesk/uni/jobs: HTTP Error 429: Too Many Requests",
+    "Workday: Mastercard: Could not fetch https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/Campus/jobs: HTTP Error 429: Too Many Requests",
     "Workday: Red Hat: Could not fetch https://redhat.wd5.myworkdayjobs.com/wday/cxs/redhat/jobs/jobs: HTTP Error 429: Too Many Requests",
+    "Ashby: Cursor: Could not fetch https://api.ashbyhq.com/posting-api/job-board/cursor: HTTP Error 404: Not Found",
     "Greenhouse: Abnormal AI: Could not fetch https://boards-api.greenhouse.io/v1/boards/abnormalsecurity/jobs?content=true: HTTP Error 404: Not Found",
-    "Jibe: H&R Block: Could not fetch https://careers.hrblock.com/api/jobs?keywords=intern&page=1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'careers.hrblock.com'. (_ssl.c:1011)>",
-    "Workday: Zillow: Could not fetch https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs: HTTP Error 429: Too Many Requests"
+    "Workday: Zillow: Could not fetch https://zillow.wd5.myworkdayjobs.com/wday/cxs/zillow/Zillow_Group_External/jobs: HTTP Error 429: Too Many Requests",
+    "Jibe: H&R Block: Could not fetch https://careers.hrblock.com/api/jobs?keywords=intern&page=1: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'careers.hrblock.com'. (_ssl.c:1011)>"
   ],
   "pending_notifications": {},
   "seen": {
@@ -166,7 +167,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-08T00:46:36+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-08T00:46:36+00:00",
         "message_id": 1468,
@@ -200,7 +201,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-17T17:05:15+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-17T17:05:16+00:00",
         "message_id": 1711,
@@ -221,7 +222,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-10T15:01:35+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-10T15:01:38+00:00",
         "message_id": 1130,
@@ -267,7 +268,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-16T19:45:56+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-16T19:45:56+00:00",
         "message_id": 1682,
@@ -387,7 +388,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-10-27T23:15:45+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-10-27T23:15:47+00:00",
         "message_id": 941,
@@ -421,7 +422,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-28T01:15:46+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-28T01:15:50+00:00",
         "message_id": 1292,
@@ -666,7 +667,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-24T03:15:38+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-24T03:15:39+00:00",
         "message_id": 1258,
@@ -687,7 +688,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-25T23:46:03+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-25T23:46:04+00:00",
         "message_id": 1277,
@@ -756,7 +757,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-10-29T21:30:57+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-10-29T21:30:58+00:00",
         "message_id": 978,
@@ -791,7 +792,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-11T00:16:38+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-11T00:16:38+00:00",
         "message_id": 1546,
@@ -941,7 +942,7 @@
         "title": "Robot Software Engineer Intern",
         "url": "https://jobs.lever.co/SimbeRobotics/d91f42b9-50b8-4b5f-8daf-00281d7dd61c/apply"
       },
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notified_at": "2026-10-23T22:46:10+00:00"
     },
     "054edca7f7eade9b2f7bf6d2": {
@@ -1290,7 +1291,7 @@
         "title": "Software Engineering Intern, AML Platform (Summer 2027)",
         "url": "https://job-boards.greenhouse.io/hpiq/jobs/6114781004"
       },
-      "last_seen": "2026-12-17T19:31:01+00:00"
+      "last_seen": "2026-12-17T19:46:10+00:00"
     },
     "08d0b275fe13f537f5a996ac": {
       "first_seen": "2026-09-10T20:01:13+00:00",
@@ -1358,7 +1359,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-30T23:45:40+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-30T23:45:43+00:00",
         "message_id": 1322,
@@ -1570,7 +1571,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-25T21:31:06+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-25T21:31:06+00:00",
         "message_id": 1276,
@@ -1624,7 +1625,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-20T02:45:50+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-20T02:45:51+00:00",
         "message_id": 1229,
@@ -1687,7 +1688,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-03T23:46:19+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-03T23:46:23+00:00",
         "message_id": 1048,
@@ -1735,7 +1736,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-17T02:45:57+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-17T02:45:58+00:00",
         "message_id": 1699,
@@ -1862,7 +1863,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-14T19:46:03+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-14T19:46:03+00:00",
         "message_id": 1637,
@@ -2009,7 +2010,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-17T15:01:01+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-17T15:01:03+00:00",
         "message_id": 1706,
@@ -2028,7 +2029,7 @@
         "title": "Software Engineer Intern",
         "url": "https://www.coinbase.com/careers/positions/8168315?gh_jid=8168315"
       },
-      "last_seen": "2026-12-17T19:31:01+00:00"
+      "last_seen": "2026-12-17T19:46:10+00:00"
     },
     "0e49aa7b78246473ed38ab99": {
       "first_seen": "2026-09-10T20:01:13+00:00",
@@ -2318,7 +2319,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-25T03:15:35+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-25T03:15:37+00:00",
         "message_id": 1273,
@@ -2339,7 +2340,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-15T18:31:01+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-15T18:31:02+00:00",
         "message_id": 1663,
@@ -2510,7 +2511,7 @@
         "title": "Software Engineer Intern",
         "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer--Security-Government-_JR364911-1"
       },
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notified_at": "2026-10-20T14:02:06+00:00"
     },
     "11602b16e51224f635702c07": {
@@ -2763,7 +2764,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-11T23:45:54+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-11T23:45:56+00:00",
         "message_id": 1579,
@@ -2888,7 +2889,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-10-28T01:45:44+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-10-28T01:45:45+00:00",
         "message_id": 944,
@@ -3303,7 +3304,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-08T23:46:25+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-08T23:46:27+00:00",
         "message_id": 1494,
@@ -3362,7 +3363,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-09T00:16:35+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-09T00:16:38+00:00",
         "message_id": 1503,
@@ -3461,7 +3462,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-10-24T02:16:04+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-10-24T02:16:04+00:00",
         "message_id": 906,
@@ -3674,7 +3675,7 @@
         "title": "Software Engineer Intern (Summer 2027)",
         "url": "https://job-boards.greenhouse.io/purestorage/jobs/8249749"
       },
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notified_at": "2026-10-06T23:16:41+00:00"
     },
     "18a8918a72994ba809a68dac": {
@@ -4028,7 +4029,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-20T15:01:08+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-20T15:01:10+00:00",
         "message_id": 1234,
@@ -4193,7 +4194,7 @@
         "title": "Quality & Reliability Engineering Intern",
         "url": "https://www.metacareers.com/jobs/1624891432439039"
       },
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notified_at": "2026-10-15T17:15:45+00:00"
     },
     "1c573ac71416eb7662fdd5a5": {
@@ -4209,7 +4210,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-11T02:46:44+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-11T02:46:44+00:00",
         "message_id": 1553,
@@ -4278,7 +4279,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-18T15:15:50+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-18T15:15:50+00:00",
         "message_id": 1216,
@@ -4320,7 +4321,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-11T23:45:54+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-11T23:45:57+00:00",
         "message_id": 1581,
@@ -4461,7 +4462,7 @@
         "title": "Platform Engineer Intern / Co-op",
         "url": "https://jobs.ashbyhq.com/dedalus-labs/fab1accf-2b21-453b-869f-a08759fa605c"
       },
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notified_at": "2026-10-19T20:35:21+00:00"
     },
     "1de121a9a105aa241efd4b49": {
@@ -4539,7 +4540,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-04T18:45:47+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-04T18:45:48+00:00",
         "message_id": 1402,
@@ -4586,7 +4587,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-10-29T16:46:00+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-10-29T16:46:01+00:00",
         "message_id": 977,
@@ -4671,7 +4672,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-10-31T14:00:39+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-10-31T14:00:41+00:00",
         "message_id": 1002,
@@ -4771,7 +4772,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-07T00:15:42+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-07T00:15:46+00:00",
         "message_id": 1106,
@@ -4792,7 +4793,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-20T15:01:08+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-20T15:01:10+00:00",
         "message_id": 1235,
@@ -4813,7 +4814,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-20T23:45:45+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-20T23:45:46+00:00",
         "message_id": 1241,
@@ -4832,7 +4833,7 @@
         "title": "Software Engineer, Internship - Query Engines",
         "url": "https://jobs.lever.co/palantir/da774f81-c98c-4dcf-9b9c-949fd7d90a13"
       },
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notified_at": "2026-10-20T00:01:25+00:00"
     },
     "205ee44961a9f2ccc0d69e40": {
@@ -4860,7 +4861,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-15T18:31:01+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-15T18:31:02+00:00",
         "message_id": 1664,
@@ -4987,7 +4988,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-05T23:46:00+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-05T23:46:01+00:00",
         "message_id": 1430,
@@ -5223,7 +5224,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-11T02:46:28+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-11T02:46:30+00:00",
         "message_id": 1151,
@@ -5295,7 +5296,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-16T23:46:17+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-16T23:46:17+00:00",
         "message_id": 1204,
@@ -5506,7 +5507,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-10-27T23:15:45+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-10-27T23:15:46+00:00",
         "message_id": 939,
@@ -5581,7 +5582,7 @@
         "title": "Software Engineer, Intern - Labs (Summer 2027)",
         "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8263774"
       },
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notified_at": "2026-10-08T14:01:47+00:00"
     },
     "25bccbe44fc2d625126cd00b": {
@@ -5745,7 +5746,7 @@
         "title": "Innovation & Technology Internship - Software Engineering: Data & Intelligence",
         "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/NY---New-York/Innovation---Technology-Internship--Software-Engineering--Data---Intelligence-Summer-2027-Undergrad_R1081114"
       },
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notified_at": "2026-10-22T23:14:07+00:00"
     },
     "278b4bd99fd3e1bacc70f8c0": {
@@ -5812,7 +5813,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-09T19:46:34+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-09T19:46:34+00:00",
         "message_id": 1514,
@@ -6122,7 +6123,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-15T20:46:35+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-15T20:46:36+00:00",
         "message_id": 1669,
@@ -6252,7 +6253,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-09T00:16:35+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-09T00:16:37+00:00",
         "message_id": 1502,
@@ -6298,7 +6299,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-14T23:46:02+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-14T23:46:02+00:00",
         "message_id": 1641,
@@ -6332,7 +6333,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-28T01:15:46+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-28T01:15:49+00:00",
         "message_id": 1289,
@@ -6578,7 +6579,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-04T18:45:47+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-04T18:45:47+00:00",
         "message_id": 1401,
@@ -6637,7 +6638,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-21T15:45:47+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-21T15:45:48+00:00",
         "message_id": 1244,
@@ -6752,7 +6753,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-10T16:46:39+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-10T16:46:40+00:00",
         "message_id": 1532,
@@ -7040,7 +7041,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-10-26T23:16:10+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-10-26T23:16:13+00:00",
         "message_id": 921,
@@ -7324,7 +7325,7 @@
         "title": "Summer 2027 Software Engineering Intern",
         "url": "https://job-boards.greenhouse.io/thenuclearcompany/jobs/5383236008"
       },
-      "last_seen": "2026-12-17T19:31:01+00:00"
+      "last_seen": "2026-12-17T19:46:10+00:00"
     },
     "32bee27d985ea7eb1b5ce2ee": {
       "first_seen": "2026-09-10T20:01:13+00:00",
@@ -7496,7 +7497,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-28T01:15:46+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-28T01:15:47+00:00",
         "message_id": 1285,
@@ -7557,7 +7558,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-11T17:16:01+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-11T17:16:02+00:00",
         "message_id": 1565,
@@ -7680,7 +7681,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-06T18:45:51+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-06T18:45:51+00:00",
         "message_id": 1096,
@@ -7715,7 +7716,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-12T16:16:10+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-12T16:16:11+00:00",
         "message_id": 1171,
@@ -7747,7 +7748,7 @@
         "title": "Software Engineering Intern (2027)",
         "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6865687002"
       },
-      "last_seen": "2026-12-17T19:31:01+00:00"
+      "last_seen": "2026-12-17T19:46:10+00:00"
     },
     "351614ac19d3f2a205eb795d": {
       "first_seen": "2026-09-10T20:01:13+00:00",
@@ -7981,7 +7982,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-02T22:46:07+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-02T22:46:08+00:00",
         "message_id": 1356,
@@ -8012,7 +8013,7 @@
         "title": "Software Engineer Intern",
         "url": "https://www.amazon.jobs/en/jobs/10587999"
       },
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notified_at": "2026-10-23T21:31:34+00:00"
     },
     "36b0ac3b3c5e263a952c6c44": {
@@ -8134,7 +8135,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-03T00:16:16+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-03T00:16:16+00:00",
         "message_id": 1362,
@@ -8236,7 +8237,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-14T19:15:59+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-14T19:15:59+00:00",
         "message_id": 1634,
@@ -8257,7 +8258,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-03T23:46:19+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-03T23:46:21+00:00",
         "message_id": 1044,
@@ -8345,7 +8346,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-14T18:45:55+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-14T18:45:57+00:00",
         "message_id": 1631,
@@ -8416,7 +8417,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-21T00:45:45+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-21T00:45:45+00:00",
         "message_id": 1243,
@@ -8526,7 +8527,7 @@
         "title": "Vehicle Software Engineer Intern",
         "url": "https://job-boards.greenhouse.io/inversionspace/jobs/4745083005"
       },
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notified_at": "2026-10-19T23:16:23+00:00"
     },
     "3a920bfcb222959c6b3d30b0": {
@@ -8592,7 +8593,7 @@
         "title": "Software Developer Intern",
         "url": "https://jobs.jobvite.com/tylertech/job/ouQXAfwB?nl=1&nl=1&fr=false"
       },
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notified_at": "2026-10-19T22:46:22+00:00"
     },
     "3acc1f0b7e7c34c755f25351": {
@@ -8662,7 +8663,7 @@
         "title": "Software Development Engineer Intern - Summer 2027 (USA) , Amazon Dedicated Cloud (ADC)",
         "url": "https://www.amazon.jobs/en/jobs/10559746"
       },
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notified_at": "2026-09-24T22:31:19+00:00"
     },
     "3afb2aedce0a08e9d0eea97a": {
@@ -8699,7 +8700,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-12T15:00:59+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-12T15:00:59+00:00",
         "message_id": 1591,
@@ -8778,7 +8779,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-01T15:01:44+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-01T15:01:45+00:00",
         "message_id": 1328,
@@ -9141,7 +9142,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-08T23:46:25+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-08T23:46:28+00:00",
         "message_id": 1497,
@@ -9203,7 +9204,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-05T00:15:44+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-05T00:15:46+00:00",
         "message_id": 1416,
@@ -9237,7 +9238,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-10T16:16:35+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-10T16:16:35+00:00",
         "message_id": 1530,
@@ -9303,7 +9304,7 @@
         "title": "Software Engineer Intern",
         "url": "https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Software-Engineer--Security-Government-_JR364911"
       },
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notified_at": "2026-10-19T22:46:22+00:00"
     },
     "3fee2a1b3666c2cc23d83ef7": {
@@ -9329,7 +9330,7 @@
         "title": "Software Development Engineer Intern - Summer 2027 (USA)",
         "url": "https://www.amazon.jobs/en/jobs/10552937"
       },
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notified_at": "2026-09-18T00:07:26+00:00"
     },
     "4006090ef198e56518753631": {
@@ -9385,7 +9386,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-15T04:55:50+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-15T04:55:51+00:00",
         "message_id": 1656,
@@ -9490,7 +9491,7 @@
         "title": "Security Software Engineering Intern 2027",
         "url": "https://job-boards.greenhouse.io/verkada/jobs/5213881007"
       },
-      "last_seen": "2026-12-17T19:31:01+00:00"
+      "last_seen": "2026-12-17T19:46:10+00:00"
     },
     "414957c75b9aefe0922ace3a": {
       "first_seen": "2026-11-05T18:45:50+00:00",
@@ -9505,7 +9506,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-05T18:45:50+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-05T18:45:50+00:00",
         "message_id": 1083,
@@ -9581,13 +9582,34 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-03T23:46:19+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-03T23:46:20+00:00",
         "message_id": 1040,
         "provider": "telegram"
       },
       "notified_at": "2026-11-03T23:46:19+00:00"
+    },
+    "41c7c98738818700cf46c2d3": {
+      "first_seen": "2026-12-17T19:46:10+00:00",
+      "job": {
+        "company": "Motorola Solutions",
+        "employment_type": "",
+        "location": "Schaumburg, IL | Plantation, FL",
+        "source": "Simplify Summer 2027",
+        "team": "",
+        "title": "Android Platform Software Engineer Intern",
+        "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Android-Platform-Software-Engineering-Intern---Summer-2027_R68365"
+      },
+      "last_notification_provider": "telegram",
+      "last_notified_at": "2026-12-17T19:46:10+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
+      "notification_receipt": {
+        "accepted_at": "2026-12-17T19:46:11+00:00",
+        "message_id": 1714,
+        "provider": "telegram"
+      },
+      "notified_at": "2026-12-17T19:46:10+00:00"
     },
     "41cd4f3e1e181f4101a2d214": {
       "first_seen": "2026-10-05T14:01:23+00:00",
@@ -10377,7 +10399,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-04T16:45:43+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-04T16:45:43+00:00",
         "message_id": 1398,
@@ -10628,7 +10650,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-04T00:16:26+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-04T00:16:27+00:00",
         "message_id": 1052,
@@ -10779,7 +10801,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-21T16:15:44+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-21T16:15:44+00:00",
         "message_id": 1245,
@@ -10800,7 +10822,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-25T03:15:35+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-25T03:15:38+00:00",
         "message_id": 1274,
@@ -10935,7 +10957,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-10T00:16:46+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-10T00:16:46+00:00",
         "message_id": 1520,
@@ -11008,7 +11030,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-08T20:01:32+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-08T20:01:35+00:00",
         "message_id": 1487,
@@ -11029,7 +11051,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-15T20:16:01+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-15T20:16:01+00:00",
         "message_id": 1667,
@@ -11155,7 +11177,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-23T15:00:45+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-23T15:00:45+00:00",
         "message_id": 1248,
@@ -11267,7 +11289,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-02T23:46:09+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-02T23:46:10+00:00",
         "message_id": 1359,
@@ -11389,7 +11411,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-12T23:45:56+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-12T23:45:56+00:00",
         "message_id": 1174,
@@ -11508,7 +11530,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-07T15:00:41+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-07T15:00:42+00:00",
         "message_id": 1107,
@@ -11527,7 +11549,7 @@
         "title": "R&D Software Engineer Intern",
         "url": "https://jobs.keysight.com/jobs/55110?icims=1"
       },
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notified_at": "2026-10-20T23:16:29+00:00"
     },
     "50d8046643cfdad6c201b68f": {
@@ -11556,7 +11578,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-14T19:15:59+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-14T19:16:00+00:00",
         "message_id": 1635,
@@ -11671,7 +11693,7 @@
         "title": "Software Developer Intern",
         "url": "https://uline.wd1.myworkdayjobs.com/Uline_Careers/job/Pleasant-Prairie-WI/Software-Development-Internship---Summer-2027_R268537"
       },
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notified_at": "2026-10-22T14:02:11+00:00"
     },
     "513a4ef1b8a010cd3bf44dce": {
@@ -11734,7 +11756,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-07T23:46:31+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-07T23:46:32+00:00",
         "message_id": 1461,
@@ -11765,7 +11787,7 @@
         "title": "Software Engineer Intern (Summer 2027), Early Career",
         "url": "https://job-boards.greenhouse.io/affirm/jobs/8011590003"
       },
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notified_at": "2026-10-02T22:01:21+00:00"
     },
     "520ae326caf0a96ff2449239": {
@@ -12121,7 +12143,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-04T23:45:50+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-04T23:45:50+00:00",
         "message_id": 1409,
@@ -12255,7 +12277,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-10T00:16:46+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-10T00:16:47+00:00",
         "message_id": 1522,
@@ -12545,7 +12567,7 @@
         "title": "Software Engineer Intern - Platform & Applications",
         "url": "https://cvshealth.wd1.myworkdayjobs.com/CVS_Health_Careers/job/AZ---Scottsdale/Innovation-Technology-Internship-Software-Engineering--Platform---Applications-Summer-2027-Undergrad_R1081193"
       },
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notified_at": "2026-10-22T23:14:07+00:00"
     },
     "58f86de65393fd87e92d1f66": {
@@ -12660,7 +12682,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-10T23:46:27+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-10T23:46:27+00:00",
         "message_id": 1139,
@@ -13078,7 +13100,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-10T00:46:34+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-10T00:46:35+00:00",
         "message_id": 1526,
@@ -13125,7 +13147,7 @@
         "title": "Quantitative Software Developer Intern",
         "url": "https://boards.greenhouse.io/point72/jobs/7297666002?gh_jid=7297666002"
       },
-      "last_seen": "2026-12-17T19:31:01+00:00"
+      "last_seen": "2026-12-17T19:46:10+00:00"
     },
     "5d60cf9cd35356678752d103": {
       "first_seen": "2026-09-23T22:45:41+00:00",
@@ -13331,7 +13353,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-30T22:15:42+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-30T22:15:42+00:00",
         "message_id": 1316,
@@ -13470,7 +13492,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-10T00:01:47+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-10T00:01:48+00:00",
         "message_id": 1116,
@@ -13651,7 +13673,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-16T16:46:05+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-16T16:46:06+00:00",
         "message_id": 1681,
@@ -13782,7 +13804,7 @@
         "title": "Software Engineering Intern",
         "url": "https://www.metacareers.com/jobs/1952991802037374"
       },
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notified_at": "2026-10-06T17:02:08+00:00"
     },
     "63c4a05e36e2e19c20ae7a3b": {
@@ -13851,7 +13873,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-05T03:16:18+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-05T03:16:19+00:00",
         "message_id": 1066,
@@ -13900,7 +13922,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-09T15:46:14+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-09T15:46:15+00:00",
         "message_id": 1108,
@@ -14094,7 +14116,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-08T20:01:32+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-08T20:01:34+00:00",
         "message_id": 1485,
@@ -14114,7 +14136,7 @@
         "title": "Software Engineering Intern, Android (Summer 2027)",
         "url": "https://boards.greenhouse.io/robinhood/jobs/8142961?t=gh_src%3D&gh_jid=8142961"
       },
-      "last_seen": "2026-12-17T19:31:01+00:00"
+      "last_seen": "2026-12-17T19:46:10+00:00"
     },
     "658faac168de78088fa19242": {
       "first_seen": "2026-09-23T23:15:43+00:00",
@@ -14207,7 +14229,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-03T00:31:10+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-03T00:31:10+00:00",
         "message_id": 1364,
@@ -14285,7 +14307,7 @@
         "title": "Software Engineer Intern, Agent (Summer 2027)",
         "url": "https://jobs.ashbyhq.com/Sierra/34b31b67-268c-4270-b48f-72e59064c96e"
       },
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notified_at": "2026-10-19T20:35:21+00:00"
     },
     "66ea1f6007ce3f1f9c8ce47f": {
@@ -14301,7 +14323,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-19T23:45:50+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-19T23:45:52+00:00",
         "message_id": 1223,
@@ -14343,7 +14365,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-19T23:45:50+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-19T23:45:52+00:00",
         "message_id": 1224,
@@ -14390,7 +14412,7 @@
         "title": "Software Engineer Intern (Summer 2027)",
         "url": "https://jobs.ashbyhq.com/notion/3fba1c39-c5cb-47d7-9ad2-1cec4d7e9d0c"
       },
-      "last_seen": "2026-12-17T19:31:01+00:00"
+      "last_seen": "2026-12-17T19:46:10+00:00"
     },
     "67e46e11592bb9c1ecc1826c": {
       "first_seen": "2026-09-10T20:01:13+00:00",
@@ -14475,7 +14497,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-24T03:15:38+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-24T03:15:40+00:00",
         "message_id": 1259,
@@ -14549,7 +14571,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-18T23:46:03+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-18T23:46:03+00:00",
         "message_id": 1218,
@@ -14711,7 +14733,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-26T00:16:04+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-26T00:16:05+00:00",
         "message_id": 1279,
@@ -14753,7 +14775,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-17T03:45:52+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-17T03:45:53+00:00",
         "message_id": 1701,
@@ -14774,7 +14796,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-07T00:15:42+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-07T00:15:43+00:00",
         "message_id": 1100,
@@ -14795,7 +14817,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-17T15:01:01+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-17T15:01:02+00:00",
         "message_id": 1704,
@@ -14852,7 +14874,7 @@
         "title": "Software Engineering Internship - Summer 2027",
         "url": "https://job-boards.greenhouse.io/chicagotradingcampus/jobs/4716932005"
       },
-      "last_seen": "2026-12-17T19:31:01+00:00"
+      "last_seen": "2026-12-17T19:46:10+00:00"
     },
     "6ac6b91456bf52960e7bc1ee": {
       "first_seen": "2026-10-19T22:46:22+00:00",
@@ -14973,7 +14995,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-17T00:16:06+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-17T00:16:18+00:00",
         "message_id": 1205,
@@ -15103,7 +15125,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-15T00:15:57+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-15T00:15:58+00:00",
         "message_id": 1644,
@@ -15186,7 +15208,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-03T23:46:10+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-03T23:46:12+00:00",
         "message_id": 1385,
@@ -15340,7 +15362,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-11T15:00:56+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-11T15:00:58+00:00",
         "message_id": 1558,
@@ -15385,7 +15407,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-11T15:00:56+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-11T15:00:58+00:00",
         "message_id": 1559,
@@ -15472,7 +15494,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-10T21:45:55+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-10T21:45:55+00:00",
         "message_id": 1136,
@@ -15564,7 +15586,7 @@
         "title": "Software Engineering Internship (C++ or Python) – Summer 2027",
         "url": "https://www.hudsonrivertrading.com/careers/job?gh_jid=8052083"
       },
-      "last_seen": "2026-12-17T19:31:01+00:00"
+      "last_seen": "2026-12-17T19:46:10+00:00"
     },
     "6f533bd94d6815a5281a3dc1": {
       "baselined_at": "2026-10-12T18:08:02+00:00",
@@ -15593,7 +15615,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-11T02:46:28+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-11T02:46:30+00:00",
         "message_id": 1152,
@@ -15684,7 +15706,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-14T15:46:16+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-14T15:46:16+00:00",
         "message_id": 1624,
@@ -16088,7 +16110,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-11T15:00:56+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-11T15:00:59+00:00",
         "message_id": 1560,
@@ -16293,7 +16315,7 @@
         "title": "2027 Software Engineer Intern",
         "url": "https://boards.greenhouse.io/andurilindustries/jobs/5148079007?gh_jid=5148079007"
       },
-      "last_seen": "2026-12-17T19:31:01+00:00"
+      "last_seen": "2026-12-17T19:46:10+00:00"
     },
     "73a63a734f15a63e6c167a74": {
       "first_seen": "2026-09-10T20:01:13+00:00",
@@ -16373,7 +16395,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-25T03:15:35+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-25T03:15:37+00:00",
         "message_id": 1272,
@@ -16394,7 +16416,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-25T03:15:35+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-25T03:15:38+00:00",
         "message_id": 1275,
@@ -16414,7 +16436,7 @@
         "title": "Software Engineer Intern (Summer 2027)",
         "url": "https://boards.greenhouse.io/figma/jobs/6143238004?gh_jid=6143238004"
       },
-      "last_seen": "2026-12-17T19:31:01+00:00"
+      "last_seen": "2026-12-17T19:46:10+00:00"
     },
     "748ef9d022f5e9179b0b4b54": {
       "first_seen": "2026-09-10T20:01:13+00:00",
@@ -16577,7 +16599,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-01T15:46:37+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-01T15:46:37+00:00",
         "message_id": 1335,
@@ -16598,7 +16620,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-16T16:46:05+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-16T16:46:06+00:00",
         "message_id": 1680,
@@ -16773,7 +16795,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-07T23:46:31+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-07T23:46:33+00:00",
         "message_id": 1462,
@@ -16820,7 +16842,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-04T03:16:22+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-04T03:16:23+00:00",
         "message_id": 1057,
@@ -16983,7 +17005,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-28T02:15:46+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-28T02:15:50+00:00",
         "message_id": 1310,
@@ -17016,7 +17038,7 @@
         "title": "Winter 2027 Software Engineer Co-op",
         "url": "https://boards.greenhouse.io/andurilindustries/jobs/5236563007?gh_jid=5236563007"
       },
-      "last_seen": "2026-12-17T19:31:01+00:00"
+      "last_seen": "2026-12-17T19:46:10+00:00"
     },
     "78c9bd80d2e680764144c9e8": {
       "first_seen": "2026-09-23T22:45:41+00:00",
@@ -17214,7 +17236,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-20T15:01:08+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-20T15:01:09+00:00",
         "message_id": 1233,
@@ -17432,7 +17454,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-04T19:00:52+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-04T19:00:53+00:00",
         "message_id": 1406,
@@ -17466,7 +17488,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-03T00:15:45+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-03T00:15:52+00:00",
         "message_id": 1037,
@@ -17500,7 +17522,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-11T23:45:54+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-11T23:45:54+00:00",
         "message_id": 1575,
@@ -17548,7 +17570,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-17T17:05:15+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-17T17:05:16+00:00",
         "message_id": 1712,
@@ -17581,7 +17603,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-09T23:46:13+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-09T23:46:15+00:00",
         "message_id": 1113,
@@ -17678,7 +17700,7 @@
         "title": "Software Engineer Intern - Applications - Infotainment & Mobile",
         "url": "https://jobs.ashbyhq.com/rivianvw.tech/7cc3dd48-631f-45ec-ae95-46c7cf05b160"
       },
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notified_at": "2026-10-22T22:31:11+00:00"
     },
     "7c33382b79359cc1e4472458": {
@@ -17707,7 +17729,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-04T23:45:50+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-04T23:45:52+00:00",
         "message_id": 1412,
@@ -17767,7 +17789,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-14T01:00:56+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-14T01:00:57+00:00",
         "message_id": 1190,
@@ -17799,7 +17821,7 @@
         "title": "Summer Intern 2027 - Software Developer",
         "url": "https://job-boards.greenhouse.io/fiveringsllc/jobs/5349707008"
       },
-      "last_seen": "2026-12-17T19:31:01+00:00"
+      "last_seen": "2026-12-17T19:46:10+00:00"
     },
     "7d1f0c1eb49211b7435baec1": {
       "first_seen": "2026-10-21T23:16:21+00:00",
@@ -17856,7 +17878,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-06T03:15:40+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-06T03:15:41+00:00",
         "message_id": 1090,
@@ -18021,7 +18043,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-08T15:46:36+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-08T15:46:39+00:00",
         "message_id": 1478,
@@ -18067,7 +18089,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-08T20:01:32+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-08T20:01:38+00:00",
         "message_id": 1491,
@@ -18088,7 +18110,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-01T15:01:44+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-01T15:01:47+00:00",
         "message_id": 1331,
@@ -18359,7 +18381,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-06T16:30:44+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-06T16:30:44+00:00",
         "message_id": 1093,
@@ -18564,7 +18586,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-28T00:45:46+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-28T00:45:46+00:00",
         "message_id": 1284,
@@ -18666,7 +18688,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-12T15:01:10+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-12T15:01:13+00:00",
         "message_id": 1168,
@@ -18752,7 +18774,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-10T16:46:26+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-10T16:46:26+00:00",
         "message_id": 1133,
@@ -18818,7 +18840,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-29T03:46:18+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-29T03:46:18+00:00",
         "message_id": 1313,
@@ -18914,7 +18936,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-28T01:15:46+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-28T01:15:50+00:00",
         "message_id": 1291,
@@ -18973,7 +18995,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-26T00:16:04+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-26T00:16:06+00:00",
         "message_id": 1281,
@@ -19058,7 +19080,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-05T02:45:41+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-05T02:45:41+00:00",
         "message_id": 1424,
@@ -19104,7 +19126,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-19T23:45:50+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-19T23:45:51+00:00",
         "message_id": 1222,
@@ -19189,7 +19211,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-17T15:01:01+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-17T15:01:03+00:00",
         "message_id": 1705,
@@ -19236,7 +19258,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-01T15:46:37+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-01T15:46:37+00:00",
         "message_id": 1334,
@@ -19255,7 +19277,7 @@
         "title": "Software Engineering Intern 2027 (Toronto)",
         "url": "https://www.pinterestcareers.com/jobs?gh_jid=8138039"
       },
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notified_at": "2026-10-01T17:16:31+00:00"
     },
     "86763d4702ba89f5290203af": {
@@ -19342,7 +19364,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-24T00:15:36+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-24T00:15:36+00:00",
         "message_id": 1254,
@@ -19415,7 +19437,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-15T00:15:57+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-15T00:15:58+00:00",
         "message_id": 1643,
@@ -19523,7 +19545,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-14T18:45:55+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-14T18:45:56+00:00",
         "message_id": 1629,
@@ -19610,7 +19632,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-02T23:46:09+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-02T23:46:11+00:00",
         "message_id": 1361,
@@ -19683,7 +19705,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-11T00:16:24+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-11T00:16:25+00:00",
         "message_id": 1148,
@@ -19725,7 +19747,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-10-28T14:01:01+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-10-28T14:01:04+00:00",
         "message_id": 957,
@@ -19758,7 +19780,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-03T00:16:16+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-03T00:16:17+00:00",
         "message_id": 1363,
@@ -19779,7 +19801,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-14T15:00:58+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-14T15:00:59+00:00",
         "message_id": 1193,
@@ -19931,7 +19953,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-10T00:16:46+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-10T00:16:48+00:00",
         "message_id": 1524,
@@ -20153,7 +20175,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-12T15:01:10+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-12T15:01:12+00:00",
         "message_id": 1167,
@@ -20213,7 +20235,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-05T00:15:44+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-05T00:15:44+00:00",
         "message_id": 1413,
@@ -20234,7 +20256,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-11T15:00:56+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-11T15:00:57+00:00",
         "message_id": 1557,
@@ -20378,7 +20400,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-13T00:15:55+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-13T00:15:56+00:00",
         "message_id": 1176,
@@ -20504,7 +20526,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-25T03:15:35+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-25T03:15:36+00:00",
         "message_id": 1271,
@@ -20525,7 +20547,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-03T23:46:10+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-03T23:46:11+00:00",
         "message_id": 1384,
@@ -20583,7 +20605,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-10-28T01:45:44+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-10-28T01:45:45+00:00",
         "message_id": 945,
@@ -20675,7 +20697,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-15T00:46:04+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-15T00:46:05+00:00",
         "message_id": 1645,
@@ -20763,7 +20785,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-26T00:16:04+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-26T00:16:06+00:00",
         "message_id": 1280,
@@ -20978,7 +21000,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-25T03:15:35+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-25T03:15:36+00:00",
         "message_id": 1270,
@@ -21116,7 +21138,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-02T00:16:24+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-02T00:16:25+00:00",
         "message_id": 1341,
@@ -21228,7 +21250,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-17T15:01:01+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-17T15:01:04+00:00",
         "message_id": 1707,
@@ -21274,7 +21296,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-17T17:05:15+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-17T17:05:15+00:00",
         "message_id": 1710,
@@ -21320,7 +21342,7 @@
         "title": "Software Engineer Intern - Connected Systems",
         "url": "https://jobs.ashbyhq.com/rivianvw.tech/62e45b20-cbdc-4d16-9466-00bc158b7a7f"
       },
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notified_at": "2026-10-22T22:31:11+00:00"
     },
     "94214a0407ecc1951b5559af": {
@@ -21360,7 +21382,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-10T22:46:30+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-10T22:46:31+00:00",
         "message_id": 1138,
@@ -21517,7 +21539,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-30T23:45:40+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-30T23:45:44+00:00",
         "message_id": 1323,
@@ -21550,7 +21572,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-11T00:46:34+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-11T00:46:35+00:00",
         "message_id": 1550,
@@ -21585,7 +21607,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-01T00:00:56+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-01T00:00:56+00:00",
         "message_id": 1324,
@@ -21786,7 +21808,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-15T15:46:01+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-15T15:46:02+00:00",
         "message_id": 1661,
@@ -21846,7 +21868,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-07T16:46:17+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-07T16:46:17+00:00",
         "message_id": 1451,
@@ -21942,7 +21964,7 @@
         "title": "2027 Summer Internship – Software Engineer",
         "url": "https://boards.greenhouse.io/point72/jobs/8885733002?gh_jid=8885733002"
       },
-      "last_seen": "2026-12-17T19:31:01+00:00"
+      "last_seen": "2026-12-17T19:46:10+00:00"
     },
     "981a48a612d816ac410f6f58": {
       "first_seen": "2026-09-17T22:45:36+00:00",
@@ -21982,7 +22004,7 @@
         "title": "Software Engineer",
         "url": "https://www.janestreet.com/join-jane-street/apply/8599644002?gh_jid=8599644002"
       },
-      "last_seen": "2026-12-17T19:31:01+00:00"
+      "last_seen": "2026-12-17T19:46:10+00:00"
     },
     "98b1a42dda97deca76368a93": {
       "first_seen": "2026-10-20T21:01:37+00:00",
@@ -21995,7 +22017,7 @@
         "title": "Mobile Software Engineer Intern",
         "url": "https://jobs.ashbyhq.com/skydio/8a237302-3fe8-4403-b32b-7690f333ba52"
       },
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notified_at": "2026-10-20T21:01:37+00:00"
     },
     "98db3480f091a9a0aafff1ce": {
@@ -22143,7 +22165,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-28T01:15:46+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-28T01:15:52+00:00",
         "message_id": 1295,
@@ -22298,7 +22320,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-15T23:45:53+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-15T23:45:53+00:00",
         "message_id": 1671,
@@ -22525,7 +22547,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-28T01:15:46+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-28T01:15:47+00:00",
         "message_id": 1286,
@@ -22582,7 +22604,7 @@
         "title": "Software Engineer Intern (Summer 2027)",
         "url": "https://jobs.ashbyhq.com/saronic/60afb634-5515-4347-824a-3816735541c2"
       },
-      "last_seen": "2026-12-17T19:31:01+00:00"
+      "last_seen": "2026-12-17T19:46:10+00:00"
     },
     "9d64c2550b5b308024a3c1ec": {
       "first_seen": "2026-09-25T14:45:51+00:00",
@@ -22762,7 +22784,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-10-26T22:46:04+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-10-26T22:46:05+00:00",
         "message_id": 915,
@@ -22894,7 +22916,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-10T23:46:41+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-10T23:46:42+00:00",
         "message_id": 1544,
@@ -23007,7 +23029,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-01T15:01:44+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-01T15:01:51+00:00",
         "message_id": 1332,
@@ -23028,7 +23050,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-12T00:15:51+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-12T00:15:52+00:00",
         "message_id": 1584,
@@ -23073,7 +23095,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-17T02:45:57+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-17T02:45:57+00:00",
         "message_id": 1698,
@@ -23132,7 +23154,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-15T20:46:35+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-15T20:46:36+00:00",
         "message_id": 1668,
@@ -23213,7 +23235,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-12T16:16:10+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-12T16:16:11+00:00",
         "message_id": 1170,
@@ -23442,7 +23464,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-15T18:31:01+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-15T18:31:03+00:00",
         "message_id": 1665,
@@ -23537,7 +23559,7 @@
         "title": "LINK 2027: Software Development Intensive Program",
         "url": "https://job-boards.greenhouse.io/fiveringsllc/jobs/5394515008"
       },
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notified_at": "2026-10-22T03:16:23+00:00"
     },
     "a54fc471ba83bc8faa6a8106": {
@@ -23553,7 +23575,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-10-30T19:30:43+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-10-30T19:30:43+00:00",
         "message_id": 995,
@@ -23802,7 +23824,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-10T23:46:41+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-10T23:46:42+00:00",
         "message_id": 1545,
@@ -23973,7 +23995,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-08T02:46:26+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-08T02:46:28+00:00",
         "message_id": 1472,
@@ -24286,7 +24308,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-15T16:16:11+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-15T16:16:12+00:00",
         "message_id": 1199,
@@ -24521,7 +24543,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-28T01:15:46+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-28T01:15:48+00:00",
         "message_id": 1288,
@@ -24574,7 +24596,7 @@
         "title": "Undergrad Software Engineering Intern (Grad Year: Spring 2028)",
         "url": "https://job-boards.greenhouse.io/twitch/jobs/8886748002"
       },
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notified_at": "2026-10-22T22:16:06+00:00"
     },
     "ab16d515785df540a52ed256": {
@@ -24611,7 +24633,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-04T18:45:47+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-04T18:45:48+00:00",
         "message_id": 1404,
@@ -24751,7 +24773,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-10-29T23:15:41+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-10-29T23:15:44+00:00",
         "message_id": 987,
@@ -24823,7 +24845,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-10T00:16:10+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-10T00:16:13+00:00",
         "message_id": 1121,
@@ -24911,7 +24933,7 @@
         "title": "2027 Reliability Engineer Intern",
         "url": "https://boards.greenhouse.io/andurilindustries/jobs/5257682007?gh_jid=5257682007"
       },
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notified_at": "2026-10-06T00:16:20+00:00"
     },
     "ace3b2012d912642f136b8fd": {
@@ -24927,7 +24949,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-10-26T14:46:11+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-10-26T14:46:12+00:00",
         "message_id": 909,
@@ -25025,7 +25047,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-18T00:16:11+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-18T00:16:12+00:00",
         "message_id": 1211,
@@ -25512,7 +25534,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-16T23:46:00+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-16T23:46:01+00:00",
         "message_id": 1693,
@@ -25630,7 +25652,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-10-30T23:15:53+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-10-30T23:15:53+00:00",
         "message_id": 998,
@@ -25854,7 +25876,7 @@
         "title": "Software Engineering Intern, Backend",
         "url": "https://jobs.ashbyhq.com/ramp/acf6b28d-767f-483f-8ff2-114620cd7e04"
       },
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notified_at": "2026-09-24T00:46:00+00:00"
     },
     "b4aea1f73a3e15d0998b58c4": {
@@ -25870,7 +25892,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-07T15:01:05+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-07T15:01:06+00:00",
         "message_id": 1450,
@@ -25891,7 +25913,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-02T00:16:24+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-02T00:16:26+00:00",
         "message_id": 1342,
@@ -25950,7 +25972,7 @@
         "title": "Software Engineering Intern, Android",
         "url": "https://jobs.ashbyhq.com/ramp/fcf118cc-521a-4a62-9d13-945e5b6e3cb8"
       },
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notified_at": "2026-09-24T01:45:38+00:00"
     },
     "b517ce3b7e9606fa455020ed": {
@@ -26088,7 +26110,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-01T23:46:25+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-01T23:46:26+00:00",
         "message_id": 1338,
@@ -26237,7 +26259,7 @@
         "title": "Mobile Software Engineering Intern 2027",
         "url": "https://job-boards.greenhouse.io/verkada/jobs/5219131007"
       },
-      "last_seen": "2026-12-17T19:31:01+00:00"
+      "last_seen": "2026-12-17T19:46:10+00:00"
     },
     "b692d4865b41f21cd676d7d7": {
       "first_seen": "2026-11-10T00:16:10+00:00",
@@ -26310,7 +26332,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-23T23:45:35+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-23T23:45:35+00:00",
         "message_id": 1252,
@@ -26372,7 +26394,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-09T15:46:14+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-09T15:46:16+00:00",
         "message_id": 1109,
@@ -26430,7 +26452,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-25T03:15:35+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-25T03:15:35+00:00",
         "message_id": 1269,
@@ -26502,7 +26524,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-15T15:01:02+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-15T15:01:02+00:00",
         "message_id": 1657,
@@ -26584,7 +26606,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-20T15:01:08+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-20T15:01:11+00:00",
         "message_id": 1236,
@@ -26690,7 +26712,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-04T00:16:09+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-04T00:16:10+00:00",
         "message_id": 1387,
@@ -26711,7 +26733,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-08T20:01:32+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-08T20:01:36+00:00",
         "message_id": 1488,
@@ -26758,7 +26780,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-07T17:31:11+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-07T17:31:11+00:00",
         "message_id": 1454,
@@ -26908,7 +26930,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-11T00:16:38+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-11T00:16:39+00:00",
         "message_id": 1548,
@@ -26942,7 +26964,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-13T23:45:53+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-13T23:45:54+00:00",
         "message_id": 1187,
@@ -26976,7 +26998,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-14T19:15:59+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-14T19:16:00+00:00",
         "message_id": 1636,
@@ -26997,7 +27019,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-08T20:01:32+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-08T20:01:37+00:00",
         "message_id": 1490,
@@ -27244,7 +27266,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-04T00:16:09+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-04T00:16:10+00:00",
         "message_id": 1386,
@@ -27371,7 +27393,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-28T01:15:46+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-28T01:15:51+00:00",
         "message_id": 1294,
@@ -27513,7 +27535,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-24T15:00:45+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-24T15:00:47+00:00",
         "message_id": 1264,
@@ -27583,7 +27605,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-16T21:31:01+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-16T21:31:02+00:00",
         "message_id": 1688,
@@ -27630,7 +27652,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-10T16:46:26+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-10T16:46:27+00:00",
         "message_id": 1134,
@@ -27746,7 +27768,7 @@
         "title": "Intern, Software Engineering",
         "url": "https://job-boards.greenhouse.io/braze/jobs/8301086"
       },
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notified_at": "2026-10-19T20:59:32+00:00"
     },
     "c127fc314f531a5658060754": {
@@ -27885,7 +27907,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-23T02:45:39+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-23T02:45:39+00:00",
         "message_id": 1247,
@@ -27939,7 +27961,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-03T00:46:12+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-03T00:46:13+00:00",
         "message_id": 1366,
@@ -27972,7 +27994,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-17T23:46:03+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-17T23:46:03+00:00",
         "message_id": 1208,
@@ -27993,7 +28015,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-15T15:46:01+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-15T15:46:02+00:00",
         "message_id": 1662,
@@ -28146,7 +28168,7 @@
         "title": "High School Internship, Software Engineering (Summer 2027)",
         "url": "https://stripe.com/jobs/search?gh_jid=8241260"
       },
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notified_at": "2026-10-01T01:46:20+00:00"
     },
     "c3b1b42919c1d25b1606c7d5": {
@@ -28234,7 +28256,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-03T16:31:33+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-03T16:31:33+00:00",
         "message_id": 1377,
@@ -28255,7 +28277,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-05T15:00:50+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-05T15:00:54+00:00",
         "message_id": 1078,
@@ -28297,7 +28319,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-07T16:46:17+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-07T16:46:18+00:00",
         "message_id": 1453,
@@ -28601,7 +28623,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-01T15:01:44+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-01T15:01:51+00:00",
         "message_id": 1333,
@@ -28752,7 +28774,7 @@
         "title": "Backend Software Engineering Intern 2027",
         "url": "https://job-boards.greenhouse.io/verkada/jobs/5210813007"
       },
-      "last_seen": "2026-12-17T19:31:01+00:00"
+      "last_seen": "2026-12-17T19:46:10+00:00"
     },
     "c8f220672249c9217b65bc7d": {
       "first_seen": "2026-09-10T20:01:13+00:00",
@@ -28873,7 +28895,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-28T02:15:46+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-28T02:15:48+00:00",
         "message_id": 1306,
@@ -29101,7 +29123,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-14T23:46:02+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-14T23:46:02+00:00",
         "message_id": 1642,
@@ -29431,7 +29453,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-28T01:15:46+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-28T01:15:49+00:00",
         "message_id": 1290,
@@ -29534,7 +29556,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-10-29T15:16:00+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-10-29T15:16:01+00:00",
         "message_id": 975,
@@ -29712,7 +29734,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-09T00:16:35+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-09T00:16:36+00:00",
         "message_id": 1498,
@@ -29733,7 +29755,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-20T15:01:08+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-20T15:01:12+00:00",
         "message_id": 1238,
@@ -29768,7 +29790,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-10T17:01:39+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-10T17:01:39+00:00",
         "message_id": 1533,
@@ -29835,7 +29857,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-08T20:01:32+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-08T20:01:37+00:00",
         "message_id": 1489,
@@ -30022,7 +30044,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-16T02:45:49+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-16T02:45:50+00:00",
         "message_id": 1678,
@@ -30056,7 +30078,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-08T15:46:36+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-08T15:46:39+00:00",
         "message_id": 1479,
@@ -30171,7 +30193,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-08T20:01:32+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-08T20:01:34+00:00",
         "message_id": 1486,
@@ -30465,7 +30487,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-23T18:30:39+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-23T18:30:39+00:00",
         "message_id": 1250,
@@ -30486,7 +30508,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-08T00:16:35+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-08T00:16:36+00:00",
         "message_id": 1466,
@@ -30586,7 +30608,7 @@
         "title": "AI Software Intern",
         "url": "https://globalfoundries.wd1.myworkdayjobs.com/External/job/USA---California---Santa-Clara/AI-Software-Intern--Summer-2027-_JR-2604029"
       },
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notified_at": "2026-10-21T23:16:21+00:00"
     },
     "d5c75628ec7389fb7d3bb633": {
@@ -30680,7 +30702,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-17T17:50:34+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-17T17:50:34+00:00",
         "message_id": 1713,
@@ -30701,7 +30723,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-17T00:16:09+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-17T00:16:09+00:00",
         "message_id": 1694,
@@ -30722,7 +30744,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-17T00:16:09+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-17T00:16:10+00:00",
         "message_id": 1695,
@@ -30743,7 +30765,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-16T16:16:06+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-16T16:16:06+00:00",
         "message_id": 1679,
@@ -30788,7 +30810,7 @@
         "title": "2027 Platform Engineering Intern",
         "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8171699"
       },
-      "last_seen": "2026-12-17T19:31:01+00:00"
+      "last_seen": "2026-12-17T19:46:10+00:00"
     },
     "d6c82da7caf5c0398dec6f77": {
       "first_seen": "2026-09-10T20:01:13+00:00",
@@ -30930,7 +30952,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-05T00:45:51+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-05T00:45:54+00:00",
         "message_id": 1422,
@@ -31003,7 +31025,7 @@
         "title": "Forward Deployed Software Engineer, Internship - Warp Speed",
         "url": "https://jobs.lever.co/palantir/b3d81928-6c26-432f-8a0a-36602c2eefcb"
       },
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notified_at": "2026-10-22T21:46:08+00:00"
     },
     "d87fe3939d693adc946357c7": {
@@ -31019,7 +31041,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-14T18:45:55+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-14T18:45:58+00:00",
         "message_id": 1632,
@@ -31133,7 +31155,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-03T23:46:10+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-03T23:46:10+00:00",
         "message_id": 1383,
@@ -31273,7 +31295,7 @@
         "title": "Quantitative Developer Intern - Summer 2027",
         "url": "https://www.tower-research.com/open-positions?gh_jid=8044334"
       },
-      "last_seen": "2026-12-17T19:31:01+00:00"
+      "last_seen": "2026-12-17T19:46:10+00:00"
     },
     "db1108e1f3fea3649627a66c": {
       "first_seen": "2026-09-10T20:01:13+00:00",
@@ -31300,7 +31322,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-13T00:15:55+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-13T00:15:57+00:00",
         "message_id": 1179,
@@ -31403,7 +31425,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-12T15:01:10+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-12T15:01:10+00:00",
         "message_id": 1163,
@@ -31436,7 +31458,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-11T00:16:38+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-11T00:16:39+00:00",
         "message_id": 1547,
@@ -31532,7 +31554,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-08T15:46:36+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-08T15:46:36+00:00",
         "message_id": 1477,
@@ -31668,7 +31690,7 @@
         "title": "Software Engineer, Intern (Summer)",
         "url": "https://stripe.com/jobs/search?gh_jid=8128745"
       },
-      "last_seen": "2026-12-17T19:31:01+00:00"
+      "last_seen": "2026-12-17T19:46:10+00:00"
     },
     "de78b391fbec1a40e3af68ea": {
       "first_seen": "2026-09-10T20:01:13+00:00",
@@ -31802,7 +31824,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-12T15:01:10+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-12T15:01:11+00:00",
         "message_id": 1165,
@@ -31823,7 +31845,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-20T23:45:45+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-20T23:45:46+00:00",
         "message_id": 1240,
@@ -31884,7 +31906,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-12T15:01:10+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-12T15:01:11+00:00",
         "message_id": 1164,
@@ -31905,7 +31927,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-04T15:00:49+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-04T15:00:50+00:00",
         "message_id": 1392,
@@ -31962,7 +31984,7 @@
         "title": "Software Engineering Intern (Summer 2027)",
         "url": "https://job-boards.greenhouse.io/scaleai/jobs/4730845005"
       },
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notified_at": "2026-09-29T03:05:16+00:00"
     },
     "e0ea705d512160fffd13f5dd": {
@@ -32031,7 +32053,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-08T00:16:35+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-08T00:16:36+00:00",
         "message_id": 1465,
@@ -32183,7 +32205,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-28T02:15:46+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-28T02:15:47+00:00",
         "message_id": 1305,
@@ -32264,7 +32286,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-21T00:15:49+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-21T00:15:49+00:00",
         "message_id": 1242,
@@ -32333,7 +32355,7 @@
         "title": "Software Engineering Intern, Product & Developer Productivity (Summer 2027)",
         "url": "https://job-boards.greenhouse.io/hpiq/jobs/6114890004"
       },
-      "last_seen": "2026-12-17T19:31:01+00:00"
+      "last_seen": "2026-12-17T19:46:10+00:00"
     },
     "e409c168a9f002a4481974f9": {
       "first_seen": "2026-09-10T20:01:13+00:00",
@@ -32372,7 +32394,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-20T15:01:08+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-20T15:01:09+00:00",
         "message_id": 1232,
@@ -32569,7 +32591,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-15T15:01:02+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-15T15:01:03+00:00",
         "message_id": 1659,
@@ -32611,7 +32633,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-16T20:15:58+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-16T20:15:58+00:00",
         "message_id": 1683,
@@ -32632,7 +32654,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-05T23:45:41+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-05T23:45:42+00:00",
         "message_id": 1084,
@@ -32764,7 +32786,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-24T00:15:36+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-24T00:15:37+00:00",
         "message_id": 1256,
@@ -32811,7 +32833,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-11T15:00:56+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-11T15:00:57+00:00",
         "message_id": 1556,
@@ -32903,7 +32925,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-07T16:46:17+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-07T16:46:18+00:00",
         "message_id": 1452,
@@ -32924,7 +32946,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-28T01:15:46+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-28T01:15:48+00:00",
         "message_id": 1287,
@@ -32981,7 +33003,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-04T18:45:47+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-04T18:45:48+00:00",
         "message_id": 1403,
@@ -33000,7 +33022,7 @@
         "title": "Software Engineer Intern",
         "url": "https://jobs.ashbyhq.com/hadrian-automation/2b0423c6-947d-4226-8d23-90743bd5e63e"
       },
-      "last_seen": "2026-12-17T19:31:01+00:00"
+      "last_seen": "2026-12-17T19:46:10+00:00"
     },
     "e87bf82e0834909094c42cb5": {
       "first_seen": "2026-10-05T14:46:20+00:00",
@@ -33127,7 +33149,7 @@
         "title": "Software Engineer, Intern (Summer 2027) - US",
         "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8171041"
       },
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notified_at": "2026-09-15T17:38:23+00:00"
     },
     "e9451be6fc9af7e3c806078e": {
@@ -33183,7 +33205,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-11T23:45:54+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-11T23:45:56+00:00",
         "message_id": 1578,
@@ -33495,7 +33517,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-06T03:15:40+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-06T03:15:42+00:00",
         "message_id": 1091,
@@ -33782,7 +33804,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-27T02:45:52+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-27T02:45:53+00:00",
         "message_id": 1283,
@@ -33916,7 +33938,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-04T19:00:52+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-04T19:00:53+00:00",
         "message_id": 1405,
@@ -34422,7 +34444,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-14T18:45:55+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-14T18:45:56+00:00",
         "message_id": 1630,
@@ -34564,7 +34586,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-10-31T14:00:39+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-10-31T14:00:46+00:00",
         "message_id": 1010,
@@ -34784,7 +34806,7 @@
         "title": "Software Engineer Intern (2027) - Austin, TX",
         "url": "https://boards.greenhouse.io/cloudflare/jobs/8199958?gh_jid=8199958"
       },
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notified_at": "2026-10-22T03:01:27+00:00"
     },
     "f7f40b2bbafd4f02ea21bf9b": {
@@ -34879,7 +34901,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-06T15:45:48+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-06T15:45:48+00:00",
         "message_id": 1092,
@@ -34965,7 +34987,7 @@
         "title": "Undergrad Software Engineering Intern (Grad Year: Winter 2027)",
         "url": "https://job-boards.greenhouse.io/twitch/jobs/8886605002"
       },
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notified_at": "2026-10-22T22:16:06+00:00"
     },
     "f95ec8be3d0dd815d23eaa8e": {
@@ -35211,7 +35233,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-10T16:46:26+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-10T16:46:28+00:00",
         "message_id": 1135,
@@ -35253,7 +35275,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-09T16:16:33+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-09T16:16:33+00:00",
         "message_id": 1509,
@@ -35312,7 +35334,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-14T01:16:03+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-14T01:16:04+00:00",
         "message_id": 1191,
@@ -35345,7 +35367,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-07T23:46:31+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-07T23:46:32+00:00",
         "message_id": 1460,
@@ -35406,7 +35428,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-11T23:45:54+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-11T23:45:57+00:00",
         "message_id": 1580,
@@ -35427,7 +35449,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-12T15:01:10+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-12T15:01:12+00:00",
         "message_id": 1166,
@@ -35446,7 +35468,7 @@
         "title": "Software Engineer Intern - Summer 2027",
         "url": "https://jobs.ashbyhq.com/skydio/79fdda46-4ff5-42c7-b208-55f2084cdb8c"
       },
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notified_at": "2026-10-14T19:30:57+00:00"
     },
     "fcd2abdeb1c73253ca71e145": {
@@ -35462,7 +35484,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-28T01:15:46+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-28T01:15:51+00:00",
         "message_id": 1293,
@@ -35642,7 +35664,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-04T02:46:05+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-04T02:46:05+00:00",
         "message_id": 1390,
@@ -35837,7 +35859,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-12-11T23:45:54+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-12-11T23:45:55+00:00",
         "message_id": 1577,
@@ -35939,7 +35961,7 @@
       },
       "last_notification_provider": "telegram",
       "last_notified_at": "2026-11-26T02:46:09+00:00",
-      "last_seen": "2026-12-17T19:31:01+00:00",
+      "last_seen": "2026-12-17T19:46:10+00:00",
       "notification_receipt": {
         "accepted_at": "2026-11-26T02:46:10+00:00",
         "message_id": 1282,
